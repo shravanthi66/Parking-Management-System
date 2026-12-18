@@ -27,6 +27,11 @@ The main objective is to design and implement a relational database for managing
 - Inserted sample records.
 - Executed SQL queries to retrieve parking and payment information.
 
+## Project Files
+
+- ParkingManagement.sql - Database creation, sample data and SQL queries.
+- Project Report - ER diagram, relational schema, database implementation and query results.
+
 ## Learning Outcomes
 - Relational database design
 - Primary and foreign keys
