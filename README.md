@@ -1,6 +1,4 @@
-# Parking-Management-System
-Parking Management System using MySQL and Database Design
-# Parking Management System
+
 
 ## Project Overview
 This project was completed as part of the Database Design course in the M.S. in Data Science program at Wright State University.
